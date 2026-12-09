@@ -1,13 +1,13 @@
-
-
 import React from 'react'
 
 export default function Home() {
 
   return (
    <>
-    {/* block */}
-      <div className="text-2xl text-red-600 w-2xl bg-white">
+   {/* Display property */}
+    <div className='display'>
+          {/* block */}
+         <div className="text-2xl text-red-600 w-2xl bg-white">
         hello1
       </div>
       <div className="text-2xl text-red-600 w-20 bg-white">
@@ -21,9 +21,9 @@ export default function Home() {
       <div className="inline-block text-green-500 bg-amber-50 w-2xl">
           hi im inline-element
       </div>
-
-
+    </div>
      
+
 
    </>
   )
